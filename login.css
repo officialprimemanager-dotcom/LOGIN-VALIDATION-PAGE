@@ -1,0 +1,121 @@
+/* Global styling with a gradient background */
+body {
+    font-family: 'Whitney', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #404eed, #c70fb8, #db3005);
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #02305f;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Card container matching the dark theme */
+.login-card {
+    background-color: #25212bcb;
+    padding: 32px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+}
+
+.login-card h2 {
+    color: #f2f3f5;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.login-card p.subtitle {
+    color: #bec5c9;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input group styling */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #d6dae0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    background-color: #1e1f22;
+    border: 1px solid #111214;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #dbdee1;
+}
+
+.input-group input:focus {
+    border-color: #0929e0;
+    outline: none;
+}
+
+/* Button styling */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #3a4aff;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #272d72;
+}
+
+/* Message styling */
+.message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message.error {
+    color: #f23f43;
+}
+
+.message.success {
+    color: #23a55a;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 520px) {
+  body {
+    padding: 5px; /* Adds padding to the body to prevent content from touching the edges */
+  }
+    .login-card {
+        padding: 20px; /* Reduces inner padding to save space on small screens */
+        margin: 0 10px;
+        width: 100%;   /* Spans the full available width */
+        border-radius: 0; /* Optional: remove radius on tiny screens for a full-bleed look, or keep a small radius */
+    }
+} 

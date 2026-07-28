@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="login-card">
+    <h2>Welcome back!</h2>
+    <p class="subtitle">We're so excited to see you again!</p>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="username">Email or Phone Number *</label>
+        <input type="text" id="username" required>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password *</label>
+        <input type="password" id="password" required>
+      </div>
+
+      <button type="submit">Log In</button>
+    </form>
+
+    <!--This is the element that will display error/success message-->
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
